@@ -1,0 +1,62 @@
+========================================
+JOB SEEKER PLATFORM - RUNNING STATUS
+========================================
+
+✅ BACKEND: Running on http://localhost:5000
+✅ FRONTEND: Running on http://localhost:3000
+
+⚠️ DATABASE: Needs to be created
+
+========================================
+CREATE MYSQL DATABASE (3 STEPS)
+========================================
+
+Step 1: Open Command Prompt and run:
+mysql -u root -p
+
+Step 2: Create database:
+CREATE DATABASE job_seeker_db;
+EXIT;
+
+Step 3: Import schema:
+mysql -u root -p job_seeker_db < database/schema-mysql.sql
+
+========================================
+OR USE AUTOMATED SCRIPT
+========================================
+
+Double-click: setup-mysql.bat
+
+========================================
+AFTER DATABASE SETUP
+========================================
+
+Open browser: http://localhost:3000
+
+Test the application:
+1. Register as Agency
+2. Register as Job Seeker
+3. Check backend console for OTP
+4. Login and test features
+
+========================================
+PROJECT FILES
+========================================
+
+Backend Code:
+- backend/server.js
+- backend/config/database.js
+- backend/controllers/*.js
+- backend/routes/*.js
+- backend/middleware/*.js
+
+Frontend Code:
+- frontend/src/App.js
+- frontend/src/pages/*.js
+- frontend/src/services/api.js
+- frontend/src/components/*.js
+
+Database:
+- database/schema-mysql.sql
+
+========================================
